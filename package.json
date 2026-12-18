@@ -1,0 +1,11 @@
+{
+  "name": "math-senses",
+  "version": "0.1.0",
+  "description": "Public technical reference: protocol specification, architecture notes, and minimal examples for gpt-6.3-astra video_read.",
+  "type": "module",
+  "private": true,
+  "author": "math-lee-ovo",
+  "scripts": {
+    "test": "node test/verify-examples.mjs"
+  }
+}
