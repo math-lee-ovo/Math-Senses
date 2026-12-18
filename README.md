@@ -74,4 +74,10 @@ node test/verify-examples.mjs
 
 ## Notice
 
-Public technical reference by `math-lee-ovo`. No license is granted for reuse, redistribution, or derivative works without prior written permission.
+Public technical reference by `math-lee-ovo`.
+
+Use this repository as a reference and design your own implementation. Everyone's situation is different: some build frontends, some write plain HTML, some call the API directly, some ship apps.
+
+But the author's original intent is for it to truly walk with you through the rings of the years.
+
+> Easter egg: this approach can be reused with the Gemini 4 series, but the model architecture is different, so not all of it carries over.
